@@ -1,0 +1,13 @@
+{
+ "id": "touch_d",
+ "seconds": 1182,
+ "cfg": {
+  "w": 720,
+  "h": 1280,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 214,
+  "id": "touch_d",
+  "prompt": "Ultra realistic documentary photograph, vertical frame, close-up at a low angle. One adult index fingertip dipped into water in a white plate, the whole water surface around the finger densely covered with ground black pepper specks that stay in place and touch the finger, a thick pepper layer everywhere, other fingers curled, natural hand anatomy with five fingers, soft window light, shallow depth of field, no text, no watermark"
+ }
+}
