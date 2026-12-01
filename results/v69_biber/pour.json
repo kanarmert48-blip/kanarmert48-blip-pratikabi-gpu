@@ -1,0 +1,13 @@
+{
+ "id": "pour",
+ "seconds": 723,
+ "cfg": {
+  "w": 720,
+  "h": 1280,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 103,
+  "id": "pour",
+  "prompt": "Ultra realistic documentary photograph, vertical frame. Clear water being poured from a simple glass pitcher into a shallow round white ceramic plate on a light wooden kitchen table, splashing gently, side view at table height, bright soft morning window light, clean minimal kitchen background softly blurred, shallow depth of field, no people, no text, no watermark"
+ }
+}

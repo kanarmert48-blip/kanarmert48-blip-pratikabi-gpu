@@ -1,0 +1,13 @@
+{
+ "id": "scatter_b",
+ "seconds": 1143,
+ "cfg": {
+  "w": 720,
+  "h": 1280,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 109,
+  "id": "scatter_b",
+  "prompt": "Ultra realistic documentary photograph, vertical frame, top-down view. A round white plate of water on a light wooden table where black pepper flakes have suddenly rushed to the outer rim forming a dark ring, a wide perfectly clear circle of water in the center, small circular ripples in the middle, soft daylight, crisp focus, no hands, no text, no watermark"
+ }
+}

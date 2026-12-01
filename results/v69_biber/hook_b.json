@@ -1,0 +1,13 @@
+{
+ "id": "hook_b",
+ "seconds": 1255,
+ "cfg": {
+  "w": 720,
+  "h": 1280,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 102,
+  "id": "hook_b",
+  "prompt": "Ultra realistic documentary photograph, vertical frame, top-down view. A round white ceramic plate filled with clear water on a light wooden kitchen table, the whole water surface evenly covered with fine ground black pepper flakes floating on top, a single adult index fingertip hovering just above the center of the plate, other fingers curled, natural hand anatomy, soft daylight from a window, crisp focus, no text, no watermark"
+ }
+}

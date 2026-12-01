@@ -1,0 +1,13 @@
+{
+ "id": "end",
+ "seconds": 1169,
+ "cfg": {
+  "w": 720,
+  "h": 1280,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 111,
+  "id": "end",
+  "prompt": "Ultra realistic documentary photograph, vertical frame, top-down view. A white plate of clear water on a light wooden kitchen table with a neat dark ring of black pepper flakes pushed against the rim and a clear center, a small plain unlabeled bottle of green dish soap and a small glass pepper shaker beside the plate, calm soft window light, clean minimal composition, no people, no text, no watermark"
+ }
+}

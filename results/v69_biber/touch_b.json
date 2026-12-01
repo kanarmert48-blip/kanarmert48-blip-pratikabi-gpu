@@ -1,0 +1,13 @@
+{
+ "id": "touch_b",
+ "seconds": 1162,
+ "cfg": {
+  "w": 720,
+  "h": 1280,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 106,
+  "id": "touch_b",
+  "prompt": "Ultra realistic documentary photograph, vertical frame, close-up from a low side angle. A single adult index fingertip touching the water surface in the center of a white plate, the water surface evenly covered with floating black pepper flakes that stay where they are around the finger, nothing happens, other fingers curled, natural hand anatomy, soft daylight, shallow depth of field, no text, no watermark"
+ }
+}

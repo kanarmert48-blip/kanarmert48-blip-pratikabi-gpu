@@ -1,0 +1,13 @@
+{
+ "id": "sprinkle",
+ "seconds": 2216,
+ "cfg": {
+  "w": 720,
+  "h": 1280,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 104,
+  "id": "sprinkle",
+  "prompt": "Ultra realistic documentary photograph, vertical frame, macro close-up. A small plain glass pepper shaker tilted above a plate of clear water, fine black pepper flakes falling and landing on the water surface, flakes floating and spreading on top of the water, droplets and light reflections, soft window light, shallow depth of field, no hands, no labels, no text, no watermark"
+ }
+}

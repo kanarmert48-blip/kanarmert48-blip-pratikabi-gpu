@@ -1,0 +1,13 @@
+{
+ "id": "macro",
+ "seconds": 1250,
+ "cfg": {
+  "w": 720,
+  "h": 1280,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 110,
+  "id": "macro",
+  "prompt": "Ultra realistic scientific macro photograph, vertical frame. Extreme close-up of tiny black pepper flakes floating on a calm water surface, each flake resting on the surface and making small dimples in the water skin, bright reflections and refraction around the flakes, white plate visible through the water, soft backlight, very shallow depth of field, no text, no watermark"
+ }
+}
