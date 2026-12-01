@@ -1,0 +1,13 @@
+{
+ "id": "kedi01",
+ "seconds": 720,
+ "cfg": {
+  "w": 576,
+  "h": 1024,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 23,
+  "id": "kedi01",
+  "prompt": "Ultra realistic documentary photograph, vertical frame. A grey tabby cat with green eyes sitting snugly inside a small open brown cardboard box on a wooden living room floor, only its head and front paws visible above the box edge, ears forward, curious relaxed expression, soft afternoon window light from the left, cozy home background softly blurred, low angle at cat eye level, shallow depth of field, no text, no watermark"
+ }
+}
