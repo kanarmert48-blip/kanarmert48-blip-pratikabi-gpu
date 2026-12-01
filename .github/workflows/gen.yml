@@ -1,0 +1,73 @@
+name: gen
+on:
+  workflow_dispatch:
+    inputs:
+      job:
+        description: "Path of the job file, e.g. jobs/test.json"
+        required: true
+permissions:
+  contents: read
+concurrency:
+  group: gen-${{ github.event.inputs.job }}
+  cancel-in-progress: false
+env:
+  MODEL_KEY: zimage-q4k-v1
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      ids: ${{ steps.m.outputs.ids }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: m
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json
+          d = json.load(open("${{ github.event.inputs.job }}"))
+          print("ids=" + json.dumps([i["id"] for i in d["images"]]))
+          PY
+  models:
+    runs-on: ubuntu-latest
+    steps:
+      - id: cache
+        uses: actions/cache@v4
+        with:
+          path: models
+          key: ${{ env.MODEL_KEY }}
+      - if: steps.cache.outputs.cache-hit != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -e
+          mkdir -p models/bin
+          curl -fsSL -o models/z.gguf "https://huggingface.co/leejet/Z-Image-Turbo-GGUF/resolve/main/z_image_turbo-Q4_K.gguf"
+          curl -fsSL -o models/llm.gguf "https://huggingface.co/unsloth/Qwen3-4B-Instruct-2507-GGUF/resolve/main/Qwen3-4B-Instruct-2507-Q4_K_M.gguf"
+          curl -fsSL -o models/ae.safetensors "https://huggingface.co/Comfy-Org/z_image_turbo/resolve/main/split_files/vae/ae.safetensors"
+          gh api repos/leejet/stable-diffusion.cpp/releases/latest --jq '.tag_name, (.assets[].name)'
+          URL=$(gh api repos/leejet/stable-diffusion.cpp/releases/latest --jq '[.assets[] | select(.name | test("linux";"i")) | select(.name | test("x86_64|x64|amd64";"i")) | select(.name | endswith(".zip")) | select(.name | test("vulkan|cuda|rocm|sycl|opencl|musa|hip|arm";"i") | not)][0].browser_download_url')
+          echo "binary: $URL"
+          curl -fsSL -o sd.zip "$URL"
+          unzip -o sd.zip -d models/bin
+          ls -la models models/bin
+  gen:
+    needs: [plan, models]
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        id: ${{ fromJson(needs.plan.outputs.ids) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/cache/restore@v4
+        with:
+          path: models
+          key: ${{ env.MODEL_KEY }}
+          fail-on-cache-miss: true
+      - run: python3 gen.py "${{ github.event.inputs.job }}" "${{ matrix.id }}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: img-${{ matrix.id }}
+          path: out/
+          retention-days: 7

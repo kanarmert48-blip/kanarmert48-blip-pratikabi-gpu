@@ -1,0 +1,8 @@
+{
+ "defaults": {"w": 576, "h": 1024, "steps": 8},
+ "images": [
+  {"id": "parmak01", "seed": 21, "prompt": "Ultra realistic documentary photograph, vertical frame. Extreme macro close-up of a human hand after a long bath, the fingertips of the index, middle and ring fingers deeply wrinkled like a prune, five fingers in total, natural skin texture, clean short fingernails, small water droplets on the skin, soft window light from the side, blurred white bathroom tiles in the background, shallow depth of field, no text, no watermark"},
+  {"id": "asansor01", "seed": 22, "prompt": "Ultra realistic documentary photograph, vertical frame. Interior of an empty modern elevator cabin seen from the doorway, brushed stainless steel side walls, a large clean mirror covering the back wall reflecting the cabin and the open doors, a vertical panel of round illuminated floor buttons on the right, warm ceiling lights, slight wide angle lens, calm realistic atmosphere, no people, no text, no watermark"},
+  {"id": "kedi01", "seed": 23, "prompt": "Ultra realistic documentary photograph, vertical frame. A grey tabby cat with green eyes sitting snugly inside a small open brown cardboard box on a wooden living room floor, only its head and front paws visible above the box edge, ears forward, curious relaxed expression, soft afternoon window light from the left, cozy home background softly blurred, low angle at cat eye level, shallow depth of field, no text, no watermark"}
+ ]
+}
