@@ -1,0 +1,13 @@
+{
+ "id": "ev_a",
+ "seconds": 1249,
+ "cfg": {
+  "w": 720,
+  "h": 1280,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 301,
+  "id": "ev_a",
+  "prompt": "Ultra realistic documentary photograph, vertical frame. The front of an old small stone cottage seen straight on, two square windows side by side and an arched wooden door below them in the center, arranged so the facade accidentally resembles a surprised face, ivy on the walls, overcast soft daylight, quiet village street, no people, no text, no watermark"
+ }
+}

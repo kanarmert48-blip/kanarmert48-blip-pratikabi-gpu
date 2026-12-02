@@ -1,0 +1,13 @@
+{
+ "id": "agac_b",
+ "seconds": 1756,
+ "cfg": {
+  "w": 720,
+  "h": 1280,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 304,
+  "id": "agac_b",
+  "prompt": "Ultra realistic documentary photograph, vertical frame. Close view of a thick old oak tree trunk in a forest, two dark round knots in the bark side by side and a long horizontal crack below them that accidentally look like a sleepy face, mossy rough bark texture, soft green forest light, shallow depth of field, no people, no carving, no text, no watermark"
+ }
+}

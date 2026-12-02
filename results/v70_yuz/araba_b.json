@@ -1,0 +1,13 @@
+{
+ "id": "araba_b",
+ "seconds": 1258,
+ "cfg": {
+  "w": 720,
+  "h": 1280,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 310,
+  "id": "araba_b",
+  "prompt": "Ultra realistic documentary photograph, vertical frame. The front of a small rounded vintage car seen straight on, two round headlights and a wide chrome grille below that accidentally look like a smiling face, parked on a cobblestone street, soft morning light, shallow depth of field, no badge, no license plate, no people, no text, no watermark"
+ }
+}

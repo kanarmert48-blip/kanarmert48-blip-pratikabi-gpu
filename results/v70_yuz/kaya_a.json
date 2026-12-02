@@ -1,0 +1,13 @@
+{
+ "id": "kaya_a",
+ "seconds": 2167,
+ "cfg": {
+  "w": 720,
+  "h": 1280,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 305,
+  "id": "kaya_a",
+  "prompt": "Ultra realistic documentary photograph, vertical frame. A rugged grey seaside rock cliff with cracks, ledges and small caves, where two shadowy hollows and a ledge below them subtly form a giant stern face hidden in the stone, waves at the base, seagulls, dramatic soft evening light, wide landscape, no people, no carving, no text, no watermark"
+ }
+}
