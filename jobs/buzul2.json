@@ -1,0 +1,19 @@
+{
+ "defaults": {
+  "w": 1280,
+  "h": 720,
+  "steps": 8
+ },
+ "images": [
+  {
+   "id": "frozen_tap",
+   "seed": 901,
+   "prompt": "Ultra realistic documentary photograph, wide 16:9 frame. Macro close-up of a dry stainless kitchen faucet with no water flowing at all, a solid icicle frozen at the tip of the spout, thick white frost crystals covering the faucet and the empty sink, cold blue light, shallow depth of field, no people, natural muted colors, cinematic documentary look, no text, no logo, no watermark"
+  },
+  {
+   "id": "convoy",
+   "seed": 902,
+   "prompt": "Ultra realistic documentary photograph, wide 16:9 frame. A convoy of plain white emergency supply trucks without any markings driving slowly along a snow-covered mountain road at dusk, headlights glowing, high snow banks on both sides, grey cold light, no badges, natural muted colors, cinematic documentary look, no text, no logo, no watermark"
+  }
+ ]
+}
