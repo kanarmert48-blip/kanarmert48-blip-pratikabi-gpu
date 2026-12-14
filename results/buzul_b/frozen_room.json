@@ -1,0 +1,13 @@
+{
+ "id": "frozen_room",
+ "seconds": 1144,
+ "cfg": {
+  "w": 1280,
+  "h": 720,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 700,
+  "id": "frozen_room",
+  "prompt": "Ultra realistic documentary photograph, wide 16:9 frame. The living room of a modern apartment where heating has failed, thick white frost covering the inside of the windows, ice crystals on the sofa and bookshelf, pale blue morning light, empty room, no people, natural muted colors, cinematic documentary look, no text, no logo, no watermark"
+ }
+}

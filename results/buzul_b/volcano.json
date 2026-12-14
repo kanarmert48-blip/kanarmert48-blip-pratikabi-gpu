@@ -1,0 +1,13 @@
+{
+ "id": "volcano",
+ "seconds": 1143,
+ "cfg": {
+  "w": 1280,
+  "h": 720,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 724,
+  "id": "volcano",
+  "prompt": "Ultra realistic documentary photograph, wide 16:9 frame. A massive volcanic eruption with a towering dark ash column rising into the sky above a tropical island and the sea, ash spreading over the horizon, dramatic light, natural muted colors, cinematic documentary look, no text, no logo, no watermark"
+ }
+}

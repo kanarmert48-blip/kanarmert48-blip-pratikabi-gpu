@@ -1,0 +1,13 @@
+{
+ "id": "family_blanket",
+ "seconds": 711,
+ "cfg": {
+  "w": 1280,
+  "h": 720,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 718,
+  "id": "family_blanket",
+  "prompt": "Ultra realistic documentary photograph, wide 16:9 frame. Three people huddled together under thick wool blankets on a sofa in a dim cold room, seen from behind, faces not visible, a battery lantern on the table, natural muted colors, cinematic documentary look, no text, no logo, no watermark"
+ }
+}

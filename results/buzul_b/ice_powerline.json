@@ -1,0 +1,13 @@
+{
+ "id": "ice_powerline",
+ "seconds": 683,
+ "cfg": {
+  "w": 1280,
+  "h": 720,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 708,
+  "id": "ice_powerline",
+  "prompt": "Ultra realistic documentary photograph, wide 16:9 frame. High-voltage power transmission lines and a steel pylon coated in thick ice, long icicles hanging from the cables, snowy field, grey sky, natural muted colors, cinematic documentary look, no text, no logo, no watermark"
+ }
+}

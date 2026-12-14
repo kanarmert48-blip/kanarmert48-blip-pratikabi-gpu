@@ -1,0 +1,13 @@
+{
+ "id": "burst_pipe",
+ "seconds": 2199,
+ "cfg": {
+  "w": 1280,
+  "h": 720,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 714,
+  "id": "burst_pipe",
+  "prompt": "Ultra realistic documentary photograph, wide 16:9 frame. A burst copper water pipe in a cold basement with water frozen into a fan of ice around the split, icicles dripping from it, flashlight light, natural muted colors, cinematic documentary look, no text, no logo, no watermark"
+ }
+}

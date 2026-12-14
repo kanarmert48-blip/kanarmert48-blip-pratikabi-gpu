@@ -1,0 +1,13 @@
+{
+ "id": "pantry",
+ "seconds": 1493,
+ "cfg": {
+  "w": 1280,
+  "h": 720,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 737,
+  "id": "pantry",
+  "prompt": "Ultra realistic documentary photograph, wide 16:9 frame. A pantry shelf filled with canned food, jars of nuts, packs of biscuits and dried fruit, warm light, no text, no labels, natural muted colors, cinematic documentary look, no text, no logo, no watermark"
+ }
+}

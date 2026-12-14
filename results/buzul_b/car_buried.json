@@ -1,0 +1,13 @@
+{
+ "id": "car_buried",
+ "seconds": 708,
+ "cfg": {
+  "w": 1280,
+  "h": 720,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 722,
+  "id": "car_buried",
+  "prompt": "Ultra realistic documentary photograph, wide 16:9 frame. A passenger car almost completely buried in snow at night, windshield covered in thick ice, street lamp glow, snowflakes, natural muted colors, cinematic documentary look, no text, no logo, no watermark"
+ }
+}

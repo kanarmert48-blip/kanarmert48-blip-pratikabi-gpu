@@ -1,0 +1,13 @@
+{
+ "id": "gas_well",
+ "seconds": 2318,
+ "cfg": {
+  "w": 1280,
+  "h": 720,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 710,
+  "id": "gas_well",
+  "prompt": "Ultra realistic documentary photograph, wide 16:9 frame. A natural gas wellhead with valves and pipes completely encased in ice and frost in an open snowy field, overcast light, no people, natural muted colors, cinematic documentary look, no text, no logo, no watermark"
+ }
+}

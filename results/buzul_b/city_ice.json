@@ -1,0 +1,13 @@
+{
+ "id": "city_ice",
+ "seconds": 2309,
+ "cfg": {
+  "w": 1280,
+  "h": 720,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 702,
+  "id": "city_ice",
+  "prompt": "Ultra realistic documentary photograph, wide 16:9 frame. Aerial view at dawn of a Turkish city of concrete apartment blocks and a mosque dome completely buried in snow and ice fog, frozen streets, abandoned snow-covered cars, pale sun low on the horizon, natural muted colors, cinematic documentary look, no text, no logo, no watermark"
+ }
+}
