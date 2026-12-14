@@ -1,0 +1,13 @@
+{
+ "id": "frozen_tap",
+ "seconds": 1322,
+ "cfg": {
+  "w": 1280,
+  "h": 720,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 901,
+  "id": "frozen_tap",
+  "prompt": "Ultra realistic documentary photograph, wide 16:9 frame. Macro close-up of a dry stainless kitchen faucet with no water flowing at all, a solid icicle frozen at the tip of the spout, thick white frost crystals covering the faucet and the empty sink, cold blue light, shallow depth of field, no people, natural muted colors, cinematic documentary look, no text, no logo, no watermark"
+ }
+}
