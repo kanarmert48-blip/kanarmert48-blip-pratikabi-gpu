@@ -1,0 +1,13 @@
+{
+ "id": "sunrise_city",
+ "seconds": 688,
+ "cfg": {
+  "w": 1280,
+  "h": 720,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 738,
+  "id": "sunrise_city",
+  "prompt": "Ultra realistic documentary photograph, wide 16:9 frame. A Siberian city at sunrise in ice fog, golden light breaking through, people in winter coats walking to work seen from behind, faces not visible, frost on everything, hopeful mood, natural muted colors, cinematic documentary look, no text, no logo, no watermark"
+ }
+}

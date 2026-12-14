@@ -1,0 +1,13 @@
+{
+ "id": "glacier_air",
+ "seconds": 1248,
+ "cfg": {
+  "w": 1280,
+  "h": 720,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 704,
+  "id": "glacier_air",
+  "prompt": "Ultra realistic documentary photograph, wide 16:9 frame. Aerial view of an endless glacier with deep crevasses and wind-carved snow ridges stretching to the horizon, soft low sunlight, natural muted colors, cinematic documentary look, no text, no logo, no watermark"
+ }
+}

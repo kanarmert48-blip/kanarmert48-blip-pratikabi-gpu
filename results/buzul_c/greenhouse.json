@@ -1,0 +1,13 @@
+{
+ "id": "greenhouse",
+ "seconds": 1195,
+ "cfg": {
+  "w": 1280,
+  "h": 720,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 727,
+  "id": "greenhouse",
+  "prompt": "Ultra realistic documentary photograph, wide 16:9 frame. A large greenhouse glowing warmly at night in a snowy high plateau landscape, rows of tomato plants visible through the glass, steam rising, snowy mountains, natural muted colors, cinematic documentary look, no text, no logo, no watermark"
+ }
+}

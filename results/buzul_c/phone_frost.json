@@ -1,0 +1,13 @@
+{
+ "id": "phone_frost",
+ "seconds": 1267,
+ "cfg": {
+  "w": 1280,
+  "h": 720,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 721,
+  "id": "phone_frost",
+  "prompt": "Ultra realistic documentary photograph, wide 16:9 frame. A smartphone with a black dead screen lying on fresh snow, its edges covered in frost, macro shot, cold blue light, natural muted colors, cinematic documentary look, no text, no logo, no watermark"
+ }
+}

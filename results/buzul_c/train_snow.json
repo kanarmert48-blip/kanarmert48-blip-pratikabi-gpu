@@ -1,0 +1,13 @@
+{
+ "id": "train_snow",
+ "seconds": 2209,
+ "cfg": {
+  "w": 1280,
+  "h": 720,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 732,
+  "id": "train_snow",
+  "prompt": "Ultra realistic documentary photograph, wide 16:9 frame. A train waiting at a snowy station platform at night, people with bags walking toward it seen from behind, faces not visible, steam and snowfall in the platform lights, natural muted colors, cinematic documentary look, no text, no logo, no watermark"
+ }
+}

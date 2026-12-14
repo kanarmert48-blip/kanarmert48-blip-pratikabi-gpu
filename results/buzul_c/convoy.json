@@ -1,0 +1,13 @@
+{
+ "id": "convoy",
+ "seconds": 1259,
+ "cfg": {
+  "w": 1280,
+  "h": 720,
+  "steps": 8,
+  "cfg": 1.0,
+  "seed": 731,
+  "id": "convoy",
+  "prompt": "Ultra realistic documentary photograph, wide 16:9 frame. A convoy of emergency supply trucks driving slowly along a snow-covered mountain road at dusk, headlights glowing, snow banks taller than the trucks, no text, natural muted colors, cinematic documentary look, no text, no logo, no watermark"
+ }
+}
