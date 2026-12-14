@@ -1,0 +1,209 @@
+{
+ "defaults": {
+  "w": 1280,
+  "h": 720,
+  "steps": 8
+ },
+ "images": [
+  {
+   "id": "frozen_room",
+   "seed": 700,
+   "prompt": "Ultra realistic documentary photograph, wide 16:9 frame. The living room of a modern apartment where heating has failed, thick white frost covering the inside of the windows, ice crystals on the sofa and bookshelf, pale blue morning light, empty room, no people, natural muted colors, cinematic documentary look, no text, no logo, no watermark"
+  },
+  {
+   "id": "frozen_tap",
+   "seed": 701,
+   "prompt": "Ultra realistic documentary photograph, wide 16:9 frame. Macro close-up of a stainless kitchen faucet with a long icicle hanging from the spout and frost on the sink, cold blue light, shallow depth of field, no people, natural muted colors, cinematic documentary look, no text, no logo, no watermark"
+  },
+  {
+   "id": "city_ice",
+   "seed": 702,
+   "prompt": "Ultra realistic documentary photograph, wide 16:9 frame. Aerial view at dawn of a Turkish city of concrete apartment blocks and a mosque dome completely buried in snow and ice fog, frozen streets, abandoned snow-covered cars, pale sun low on the horizon, natural muted colors, cinematic documentary look, no text, no logo, no watermark"
+  },
+  {
+   "id": "ice_sheet",
+   "seed": 703,
+   "prompt": "Ultra realistic documentary photograph, wide 16:9 frame. The towering edge of a vast continental ice sheet, a sheer blue-white ice wall hundreds of meters high above a frozen plain, tiny dark rocks for scale, overcast sky, natural muted colors, cinematic documentary look, no text, no logo, no watermark"
+  },
+  {
+   "id": "glacier_air",
+   "seed": 704,
+   "prompt": "Ultra realistic documentary photograph, wide 16:9 frame. Aerial view of an endless glacier with deep crevasses and wind-carved snow ridges stretching to the horizon, soft low sunlight, natural muted colors, cinematic documentary look, no text, no logo, no watermark"
+  },
+  {
+   "id": "siberia_street",
+   "seed": 705,
+   "prompt": "Ultra realistic documentary photograph, wide 16:9 frame. A Siberian city street at minus fifty degrees in dense ice fog, Soviet-era apartment blocks raised on concrete stilts, frost-covered trees and power lines, a few people in fur coats walking away seen from behind, faces not visible, dim yellow street lamps, natural muted colors, cinematic documentary look, no text, no logo, no watermark"
+  },
+  {
+   "id": "siberia_village",
+   "seed": 706,
+   "prompt": "Ultra realistic documentary photograph, wide 16:9 frame. A remote Siberian village of wooden houses at extreme cold, white smoke rising straight up from every chimney, frozen river, low pink winter sun, snow-covered larch forest, natural muted colors, cinematic documentary look, no text, no logo, no watermark"
+  },
+  {
+   "id": "anatolia_winter",
+   "seed": 707,
+   "prompt": "Ultra realistic documentary photograph, wide 16:9 frame. A high plateau village in Eastern Anatolia in deep winter, flat-roofed stone houses half buried in snow, snowy mountains behind, smoke from chimneys, harsh cold light, natural muted colors, cinematic documentary look, no text, no logo, no watermark"
+  },
+  {
+   "id": "ice_powerline",
+   "seed": 708,
+   "prompt": "Ultra realistic documentary photograph, wide 16:9 frame. High-voltage power transmission lines and a steel pylon coated in thick ice, long icicles hanging from the cables, snowy field, grey sky, natural muted colors, cinematic documentary look, no text, no logo, no watermark"
+  },
+  {
+   "id": "power_plant",
+   "seed": 709,
+   "prompt": "Ultra realistic documentary photograph, wide 16:9 frame. A thermal power plant at night in a frozen landscape, massive white steam plumes lit from below, snow-covered fields, frost haze, natural muted colors, cinematic documentary look, no text, no logo, no watermark"
+  },
+  {
+   "id": "gas_well",
+   "seed": 710,
+   "prompt": "Ultra realistic documentary photograph, wide 16:9 frame. A natural gas wellhead with valves and pipes completely encased in ice and frost in an open snowy field, overcast light, no people, natural muted colors, cinematic documentary look, no text, no logo, no watermark"
+  },
+  {
+   "id": "blackout_city",
+   "seed": 711,
+   "prompt": "Ultra realistic documentary photograph, wide 16:9 frame. A city at night during a total blackout in a snowstorm, dark apartment blocks, only a few windows faintly lit by candles, snow-covered street, no street lights, natural muted colors, cinematic documentary look, no text, no logo, no watermark"
+  },
+  {
+   "id": "boiler",
+   "seed": 712,
+   "prompt": "Ultra realistic documentary photograph, wide 16:9 frame. A white wall-mounted gas combi boiler in a cold dim kitchen, its screen dark and switched off, frost on the nearby window, no brand, no text, natural muted colors, cinematic documentary look, no text, no logo, no watermark"
+  },
+  {
+   "id": "heat_pipes",
+   "seed": 713,
+   "prompt": "Ultra realistic documentary photograph, wide 16:9 frame. Thick insulated district heating pipes running above the ground along a snowy street in a Siberian city, steam escaping from a joint, apartment blocks behind, ice fog, natural muted colors, cinematic documentary look, no text, no logo, no watermark"
+  },
+  {
+   "id": "burst_pipe",
+   "seed": 714,
+   "prompt": "Ultra realistic documentary photograph, wide 16:9 frame. A burst copper water pipe in a cold basement with water frozen into a fan of ice around the split, icicles dripping from it, flashlight light, natural muted colors, cinematic documentary look, no text, no logo, no watermark"
+  },
+  {
+   "id": "water_cans",
+   "seed": 715,
+   "prompt": "Ultra realistic documentary photograph, wide 16:9 frame. A row of blue plastic water jerrycans standing in fresh snow in a courtyard of apartment blocks, frosty morning, natural muted colors, cinematic documentary look, no text, no logo, no watermark"
+  },
+  {
+   "id": "house_night",
+   "seed": 716,
+   "prompt": "Ultra realistic documentary photograph, wide 16:9 frame. A suburban house in a heavy snowstorm at night, everything dark except one small window glowing with warm light, deep snow drifts, natural muted colors, cinematic documentary look, no text, no logo, no watermark"
+  },
+  {
+   "id": "one_room",
+   "seed": 717,
+   "prompt": "Ultra realistic documentary photograph, wide 16:9 frame. A small bedroom prepared for surviving extreme cold, a heavy blanket hung over the window, a rolled towel against the bottom of the door, mattresses and duvets on the floor, a battery lantern glowing, warm cozy light, no people, natural muted colors, cinematic documentary look, no text, no logo, no watermark"
+  },
+  {
+   "id": "family_blanket",
+   "seed": 718,
+   "prompt": "Ultra realistic documentary photograph, wide 16:9 frame. Three people huddled together under thick wool blankets on a sofa in a dim cold room, seen from behind, faces not visible, a battery lantern on the table, natural muted colors, cinematic documentary look, no text, no logo, no watermark"
+  },
+  {
+   "id": "mitten_ice",
+   "seed": 719,
+   "prompt": "Ultra realistic documentary photograph, wide 16:9 frame. Close-up of a thick wool mitten covered in ice crystals and frost, snow falling, cold blue tones, shallow depth of field, natural muted colors, cinematic documentary look, no text, no logo, no watermark"
+  },
+  {
+   "id": "walker_fog",
+   "seed": 720,
+   "prompt": "Ultra realistic documentary photograph, wide 16:9 frame. A lone person in a long fur coat and hood walking away through thick ice fog on a frozen street, seen from behind, face not visible, low sun glowing through the fog, natural muted colors, cinematic documentary look, no text, no logo, no watermark"
+  },
+  {
+   "id": "phone_frost",
+   "seed": 721,
+   "prompt": "Ultra realistic documentary photograph, wide 16:9 frame. A smartphone with a black dead screen lying on fresh snow, its edges covered in frost, macro shot, cold blue light, natural muted colors, cinematic documentary look, no text, no logo, no watermark"
+  },
+  {
+   "id": "car_buried",
+   "seed": 722,
+   "prompt": "Ultra realistic documentary photograph, wide 16:9 frame. A passenger car almost completely buried in snow at night, windshield covered in thick ice, street lamp glow, snowflakes, natural muted colors, cinematic documentary look, no text, no logo, no watermark"
+  },
+  {
+   "id": "truck_night",
+   "seed": 723,
+   "prompt": "Ultra realistic documentary photograph, wide 16:9 frame. A heavy truck parked on a frozen highway in a polar night with its engine running, white exhaust vapor, headlights on, frost-covered cab, snow everywhere, no text, natural muted colors, cinematic documentary look, no text, no logo, no watermark"
+  },
+  {
+   "id": "volcano",
+   "seed": 724,
+   "prompt": "Ultra realistic documentary photograph, wide 16:9 frame. A massive volcanic eruption with a towering dark ash column rising into the sky above a tropical island and the sea, ash spreading over the horizon, dramatic light, natural muted colors, cinematic documentary look, no text, no logo, no watermark"
+  },
+  {
+   "id": "frozen_wheat",
+   "seed": 725,
+   "prompt": "Ultra realistic documentary photograph, wide 16:9 frame. A summer wheat field covered in frost and a thin layer of snow, ears of wheat bent and frozen, grey sky, desolate farmland, natural muted colors, cinematic documentary look, no text, no logo, no watermark"
+  },
+  {
+   "id": "empty_shelves",
+   "seed": 726,
+   "prompt": "Ultra realistic documentary photograph, wide 16:9 frame. A supermarket aisle with completely empty shelves, lights off, only flashlight beams cutting through the darkness, a few fallen boxes, no people, natural muted colors, cinematic documentary look, no text, no logo, no watermark"
+  },
+  {
+   "id": "greenhouse",
+   "seed": 727,
+   "prompt": "Ultra realistic documentary photograph, wide 16:9 frame. A large greenhouse glowing warmly at night in a snowy high plateau landscape, rows of tomato plants visible through the glass, steam rising, snowy mountains, natural muted colors, cinematic documentary look, no text, no logo, no watermark"
+  },
+  {
+   "id": "hospital",
+   "seed": 728,
+   "prompt": "Ultra realistic documentary photograph, wide 16:9 frame. A large hospital building at night in a heavy snowstorm with all windows lit, a generator unit and an ambulance shape covered in snow outside, no text, no logo, natural muted colors, cinematic documentary look, no text, no logo, no watermark"
+  },
+  {
+   "id": "warm_tent",
+   "seed": 729,
+   "prompt": "Ultra realistic documentary photograph, wide 16:9 frame. A large white emergency heating tent at night in a snowy city square, glowing warm from inside, a generator running beside it with exhaust vapor, snow falling, no text, no logo, natural muted colors, cinematic documentary look, no text, no logo, no watermark"
+  },
+  {
+   "id": "gym_shelter",
+   "seed": 730,
+   "prompt": "Ultra realistic documentary photograph, wide 16:9 frame. A school gymnasium turned into an emergency warming shelter, rows of camp beds with grey blankets, people seen from behind charging phones at a power strip, warm light, faces not visible, natural muted colors, cinematic documentary look, no text, no logo, no watermark"
+  },
+  {
+   "id": "convoy",
+   "seed": 731,
+   "prompt": "Ultra realistic documentary photograph, wide 16:9 frame. A convoy of emergency supply trucks driving slowly along a snow-covered mountain road at dusk, headlights glowing, snow banks taller than the trucks, no text, natural muted colors, cinematic documentary look, no text, no logo, no watermark"
+  },
+  {
+   "id": "train_snow",
+   "seed": 732,
+   "prompt": "Ultra realistic documentary photograph, wide 16:9 frame. A train waiting at a snowy station platform at night, people with bags walking toward it seen from behind, faces not visible, steam and snowfall in the platform lights, natural muted colors, cinematic documentary look, no text, no logo, no watermark"
+  },
+  {
+   "id": "layers",
+   "seed": 733,
+   "prompt": "Ultra realistic documentary photograph, wide 16:9 frame. Flat lay on a wooden floor of winter clothing layers arranged in order: thin thermal base layer, thick wool sweater, fleece jacket, windproof shell jacket, wool hat, wool socks and thick mittens, soft daylight, no text, natural muted colors, cinematic documentary look, no text, no logo, no watermark"
+  },
+  {
+   "id": "bathtub",
+   "seed": 734,
+   "prompt": "Ultra realistic documentary photograph, wide 16:9 frame. A white bathtub filled to the top with clear water and many large water bottles stacked beside it on the bathroom floor, soft light, natural muted colors, cinematic documentary look, no text, no logo, no watermark"
+  },
+  {
+   "id": "bag",
+   "seed": 735,
+   "prompt": "Ultra realistic documentary photograph, wide 16:9 frame. Flat lay of an emergency survival kit beside an open backpack: water bottles, canned food, a flashlight, a thermal blanket, a first aid box, batteries, a power bank, medicine boxes without text, on a wooden floor, natural muted colors, cinematic documentary look, no text, no logo, no watermark"
+  },
+  {
+   "id": "brazier",
+   "seed": 736,
+   "prompt": "Ultra realistic documentary photograph, wide 16:9 frame. A metal charcoal brazier glowing red inside a closed dark room with all windows shut, faint smoke hanging in the air, ominous mood, no people, natural muted colors, cinematic documentary look, no text, no logo, no watermark"
+  },
+  {
+   "id": "pantry",
+   "seed": 737,
+   "prompt": "Ultra realistic documentary photograph, wide 16:9 frame. A pantry shelf filled with canned food, jars of nuts, packs of biscuits and dried fruit, warm light, no text, no labels, natural muted colors, cinematic documentary look, no text, no logo, no watermark"
+  },
+  {
+   "id": "sunrise_city",
+   "seed": 738,
+   "prompt": "Ultra realistic documentary photograph, wide 16:9 frame. A Siberian city at sunrise in ice fog, golden light breaking through, people in winter coats walking to work seen from behind, faces not visible, frost on everything, hopeful mood, natural muted colors, cinematic documentary look, no text, no logo, no watermark"
+  },
+  {
+   "id": "last_window",
+   "seed": 739,
+   "prompt": "Ultra realistic documentary photograph, wide 16:9 frame. A snow-covered apartment block at night in the cold, one single window glowing with warm light while all others are dark, snow falling, quiet mood, natural muted colors, cinematic documentary look, no text, no logo, no watermark"
+  }
+ ]
+}
